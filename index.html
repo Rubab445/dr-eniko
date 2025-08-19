@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="./images/logo.png" type="image/x-icon">
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Dr.Eniko</title>
+</head>
+
+<body>
+
+    <main>
+        <!-- Header -->
+        <navbar class="navbar">
+            <div class="navbar__container container">
+                <div class="navbar__logo">
+                    <img src="images/logo.png" alt="Dr.Eniko Logo" class="navbar__logo-image">
+                    <img src="images/logo-text.png" alt="Dr.Eniko" class="navbar__logo-text">
+                </div>
+
+                <!-- Main Menu -->
+                <div class="navbar__main-menu">
+                    <ul class="navbar__main-menu-list">
+                        <li class="navbar__menu-list-item">
+                            <a href="index.html" class="navbar__menu-list-link">
+                                <svg width="31" height="28" viewBox="0 0 31 28" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M30.7566 15.495L16.0483 0.738342L1.24497 15.4933C1.16527 15.5701 1.10167 15.662 1.05785 15.7636C1.01404 15.8652 0.990903 15.9745 0.989788 16.0851C0.988674 16.1958 1.0096 16.3055 1.05136 16.408C1.09312 16.5105 1.15486 16.6036 1.23299 16.682C1.31112 16.7603 1.40407 16.8223 1.50642 16.8644C1.60877 16.9064 1.71847 16.9276 1.82912 16.9268C1.93976 16.926 2.04914 16.9032 2.15087 16.8597C2.2526 16.8162 2.34465 16.7528 2.42163 16.6733L4.3333 14.7683V26.5C4.3333 26.721 4.4211 26.933 4.57738 27.0893C4.73366 27.2455 4.94562 27.3333 5.16663 27.3333H12.6666C12.8876 27.3333 13.0996 27.2455 13.2559 27.0893C13.4122 26.933 13.5 26.721 13.5 26.5V19.2167C13.5 18.9957 13.5878 18.7837 13.744 18.6274C13.9003 18.4711 14.1123 18.3833 14.3333 18.3833H17.6666C17.8876 18.3833 18.0996 18.4711 18.2559 18.6274C18.4122 18.7837 18.5 18.9957 18.5 19.2167V26.5C18.5 26.721 18.5878 26.933 18.744 27.0893C18.9003 27.2455 19.1123 27.3333 19.3333 27.3333H26.8333C27.0543 27.3333 27.2663 27.2455 27.4226 27.0893C27.5788 26.933 27.6666 26.721 27.6666 26.5V14.7558L29.5766 16.6725C29.6539 16.75 29.7458 16.8115 29.8468 16.8535C29.9479 16.8955 30.0563 16.9171 30.1657 16.9173C30.2752 16.9174 30.3836 16.8959 30.4848 16.8542C30.586 16.8124 30.6779 16.7511 30.7554 16.6738C30.8329 16.5964 30.8944 16.5046 30.9363 16.4035C30.9783 16.3025 31 16.1941 31.0001 16.0846C31.0002 15.9752 30.9788 15.8668 30.937 15.7656C30.8952 15.6644 30.8339 15.5725 30.7566 15.495ZM26 13.0833L16.0441 3.09501L5.99997 13.1067V25.6667H11.8333V19.2167C11.8333 18.5536 12.0967 17.9177 12.5655 17.4489C13.0344 16.9801 13.6703 16.7167 14.3333 16.7167H17.6666C18.3297 16.7167 18.9656 16.9801 19.4344 17.4489C19.9032 17.9177 20.1666 18.5536 20.1666 19.2167V25.6667H26V13.0833Z"
+                                        fill="#3C2F2A" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="navbar__menu-list-item">
+                            <a href="#about" class="navbar__menu-list-link">About</a>
+                        </li>
+                        <li class="navbar__menu-list-item">
+                            <a href="#healing-gates" class="navbar__menu-list-link">
+                                The 7 Healing Gates
+                                <span class="navbar__dropdown"><svg width="12" height="8" viewBox="0 0 12 8" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5.3412 6.7475L1.1447 1.95075C0.649446 1.38638 1.05195 0.5 1.80357 0.5H10.1966C10.3648 0.499856 10.5295 0.548202 10.6709 0.639248C10.8124 0.730295 10.9246 0.860182 10.9941 1.01336C11.0636 1.16653 11.0875 1.3365 11.0629 1.50291C11.0383 1.66931 10.9663 1.8251 10.8554 1.95163L6.65895 6.74663C6.57682 6.84061 6.47553 6.91593 6.36189 6.96755C6.24825 7.01916 6.12488 7.04586 6.00007 7.04586C5.87526 7.04586 5.75189 7.01916 5.63825 6.96755C5.52461 6.91593 5.42332 6.84061 5.3412 6.74663V6.7475Z"
+                                            fill="#1E1E1E" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="navbar__menu-list-item">
+                            <a href="product.html" class="navbar__menu-list-link">
+                                Shop Products
+                                <span class="navbar__dropdown"><svg width="12" height="8" viewBox="0 0 12 8" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5.3412 6.7475L1.1447 1.95075C0.649446 1.38638 1.05195 0.5 1.80357 0.5H10.1966C10.3648 0.499856 10.5295 0.548202 10.6709 0.639248C10.8124 0.730295 10.9246 0.860182 10.9941 1.01336C11.0636 1.16653 11.0875 1.3365 11.0629 1.50291C11.0383 1.66931 10.9663 1.8251 10.8554 1.95163L6.65895 6.74663C6.57682 6.84061 6.47553 6.91593 6.36189 6.96755C6.24825 7.01916 6.12488 7.04586 6.00007 7.04586C5.87526 7.04586 5.75189 7.01916 5.63825 6.96755C5.52461 6.91593 5.42332 6.84061 5.3412 6.74663V6.7475Z"
+                                            fill="#1E1E1E" />
+                                    </svg>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="navbar__menu-list-item">
+                            <a href="#resources" class="navbar__menu-list-link">Resources</a>
+                        </li>
+                        <li class="navbar__menu-list-item">
+                            <a href="#" class="btn">SIGN UP</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div class="navbar__mobile-menu">
+                    <!-- Hamburger Button -->
+                    <div class="navbar__mobile-menu-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-hamburger"
+                            viewBox="0 0 18 16">
+                            <path fill="currentColor"
+                                d="M1 .5a.5.5 0 1 0 0 1h15.71a.5.5 0 0 0 0-1zM.5 8a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1A.5.5 0 0 1 .5 8m0 7a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5">
+                            </path>
+                        </svg>
+                    </div>
+
+                    <div class="navbar__mobile-menu-items">
+                        <ul class="navbar__mobile-menu-list">
+                            <li class="navbar__mobile-menu-item">
+                                <a class="close navbar__mobile-menu-link" href="#"><svg
+                                        xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close"
+                                        viewBox="0 0 18 17">
+                                        <path fill="currentColor"
+                                            d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z">
+                                        </path>
+                                    </svg></a>
+                            </li>
+                            <li class="navbar__mobile-menu-item">
+                                <a href="index.html" class="navbar__mobile-menu-link">
+                                    <svg width="31" height="28" viewBox="0 0 31 28" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M30.7566 15.495L16.0483 0.738342L1.24497 15.4933C1.16527 15.5701 1.10167 15.662 1.05785 15.7636C1.01404 15.8652 0.990903 15.9745 0.989788 16.0851C0.988674 16.1958 1.0096 16.3055 1.05136 16.408C1.09312 16.5105 1.15486 16.6036 1.23299 16.682C1.31112 16.7603 1.40407 16.8223 1.50642 16.8644C1.60877 16.9064 1.71847 16.9276 1.82912 16.9268C1.93976 16.926 2.04914 16.9032 2.15087 16.8597C2.2526 16.8162 2.34465 16.7528 2.42163 16.6733L4.3333 14.7683V26.5C4.3333 26.721 4.4211 26.933 4.57738 27.0893C4.73366 27.2455 4.94562 27.3333 5.16663 27.3333H12.6666C12.8876 27.3333 13.0996 27.2455 13.2559 27.0893C13.4122 26.933 13.5 26.721 13.5 26.5V19.2167C13.5 18.9957 13.5878 18.7837 13.744 18.6274C13.9003 18.4711 14.1123 18.3833 14.3333 18.3833H17.6666C17.8876 18.3833 18.0996 18.4711 18.2559 18.6274C18.4122 18.7837 18.5 18.9957 18.5 19.2167V26.5C18.5 26.721 18.5878 26.933 18.744 27.0893C18.9003 27.2455 19.1123 27.3333 19.3333 27.3333H26.8333C27.0543 27.3333 27.2663 27.2455 27.4226 27.0893C27.5788 26.933 27.6666 26.721 27.6666 26.5V14.7558L29.5766 16.6725C29.6539 16.75 29.7458 16.8115 29.8468 16.8535C29.9479 16.8955 30.0563 16.9171 30.1657 16.9173C30.2752 16.9174 30.3836 16.8959 30.4848 16.8542C30.586 16.8124 30.6779 16.7511 30.7554 16.6738C30.8329 16.5964 30.8944 16.5046 30.9363 16.4035C30.9783 16.3025 31 16.1941 31.0001 16.0846C31.0002 15.9752 30.9788 15.8668 30.937 15.7656C30.8952 15.6644 30.8339 15.5725 30.7566 15.495ZM26 13.0833L16.0441 3.09501L5.99997 13.1067V25.6667H11.8333V19.2167C11.8333 18.5536 12.0967 17.9177 12.5655 17.4489C13.0344 16.9801 13.6703 16.7167 14.3333 16.7167H17.6666C18.3297 16.7167 18.9656 16.9801 19.4344 17.4489C19.9032 17.9177 20.1666 18.5536 20.1666 19.2167V25.6667H26V13.0833Z"
+                                            fill="#3C2F2A" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="navbar__mobile-menu-item">
+                                <a href="#about" class="navbar__mobile-menu-link">About</a>
+                            </li>
+                            <li class="navbar__mobile-menu-item">
+                                <a href="#healing-gates" class="navbar__mobile-menu-link">
+                                    The 7 Healing Gates
+                                    <span class="navbar__dropdown"><svg width="12" height="8" viewBox="0 0 12 8"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M5.3412 6.7475L1.1447 1.95075C0.649446 1.38638 1.05195 0.5 1.80357 0.5H10.1966C10.3648 0.499856 10.5295 0.548202 10.6709 0.639248C10.8124 0.730295 10.9246 0.860182 10.9941 1.01336C11.0636 1.16653 11.0875 1.3365 11.0629 1.50291C11.0383 1.66931 10.9663 1.8251 10.8554 1.95163L6.65895 6.74663C6.57682 6.84061 6.47553 6.91593 6.36189 6.96755C6.24825 7.01916 6.12488 7.04586 6.00007 7.04586C5.87526 7.04586 5.75189 7.01916 5.63825 6.96755C5.52461 6.91593 5.42332 6.84061 5.3412 6.74663V6.7475Z"
+                                                fill="#1E1E1E" />
+                                        </svg>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="navbar__mobile-menu-list-item">
+                                <a href="product.html" class="navbar__mobile-menu-link">
+                                    Shop Products
+                                    <span class="navbar__dropdown"><svg width="12" height="8" viewBox="0 0 12 8"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M5.3412 6.7475L1.1447 1.95075C0.649446 1.38638 1.05195 0.5 1.80357 0.5H10.1966C10.3648 0.499856 10.5295 0.548202 10.6709 0.639248C10.8124 0.730295 10.9246 0.860182 10.9941 1.01336C11.0636 1.16653 11.0875 1.3365 11.0629 1.50291C11.0383 1.66931 10.9663 1.8251 10.8554 1.95163L6.65895 6.74663C6.57682 6.84061 6.47553 6.91593 6.36189 6.96755C6.24825 7.01916 6.12488 7.04586 6.00007 7.04586C5.87526 7.04586 5.75189 7.01916 5.63825 6.96755C5.52461 6.91593 5.42332 6.84061 5.3412 6.74663V6.7475Z"
+                                                fill="#1E1E1E" />
+                                        </svg>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="navbar__mobile-menu-item">
+                                <a href="#resources" class="navbar__mobile-menu-link">Resources</a>
+                            </li>
+                            <li class="navbar__mobile-menu-item">
+                                <a href="#" class="btn">SIGN UP</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </navbar>
+
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero__container container">
+                <div class="hero__image">
+                    <img src="images/hero-bg.jpg" alt="Background">
+                </div>
+                <div class="hero__content">
+                    <h2 class="hero__heading">Decode + Recode + Restore</h2>
+                    <p class="hero__description">A healing system rooted in Ayurvedic wisdom, functional medicine, and
+                        spiritual remembering.</p>
+                    <a href="#healing-gates" class="btn hero__btn--primary">explore the 7 healing gates</a>
+                    <a href="#healing-gates" class="btn hero__btn--secondary">Explore</a>
+                </div>
+                <div class="hero__pattern">
+                    <img src="images/Group.png" alt="hero background pattern">
+
+                </div>
+            </div>
+        </section>
+
+        <!-- cta -->
+        <section class="cta">
+            <div class="cta__container container">
+                <div class="cta__image"></div>
+                <div class="cta__content">
+                    <div class="cta__offer">
+                        $150 INTRODUCTORY OFFER
+                    </div>
+                    <h2 class="cta__title">
+                        Get the <span>First Two Weeks</span> of Gate I
+                    </h2>
+                    <div class="cta__description">
+                        If you’re burnt out, anxious, or depleted, this is your path back to vitality.
+                    </div>
+                </div>
+                <div class="cta__buttons">
+                    <a href="#" class="btn cta__btn--primary">purchase offer</a>
+                    <a href="#" class="btn cta__btn--secondary">about gate!</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Healing Gates -->
+        <section class="healing-gates" id="healing-gates">
+            <div class="healing-gates__container container">
+                <div class="healing-gates__content-flex">
+                    <div class="healing-gates__content">
+                        <h2 class="healing-gates__title">
+                            The 7 <span>Healing Gates</span>
+                        </h2>
+                        <p class="healing-gates__description">
+                            A step-by-step blueprint for rhythmic, embodied health
+                        </p>
+                    </div>
+                    <div class="healing-gates__arrows">
+                        <button class="healing-gates__arrow healing-gates__arrow--prev" aria-label="Previous Gate">
+                            <svg width="40" height="35" viewBox="0 0 60 35" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M20 0C20 1.855 18.1675 4.625 16.3125 6.95C13.9275 9.95 11.0775 12.5675 7.81 14.565C5.36 16.0625 2.39 17.5 0 17.5M0 17.5C2.39 17.5 5.3625 18.9375 7.81 20.435C11.0775 22.435 13.9275 25.0525 16.3125 28.0475C18.1675 30.375 20 33.15 20 35M0 17.5H60"
+                                    stroke="#B58443" stroke-width="2.5" />
+                            </svg>
+
+                        </button>
+                        <button class="healing-gates__arrow healing-gates__arrow--next" aria-label="Next Gate">
+                            <svg width="40" height="35" viewBox="0 0 60 35" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M40 0C40 1.855 41.8325 4.625 43.6875 6.95C46.0725 9.95 48.9225 12.5675 52.19 14.565C54.64 16.0625 57.61 17.5 60 17.5M60 17.5C57.61 17.5 54.6375 18.9375 52.19 20.435C48.9225 22.435 46.0725 25.0525 43.6875 28.0475C41.8325 30.375 40 33.15 40 35M60 17.5H0"
+                                    stroke="#B58443" stroke-width="2.5" />
+                            </svg>
+
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="healing-gates__cards healing-gates__slider">
+
+                    <!-- Card 1 -->
+                    <div class="healing-gates__card healing-gates__card__1">
+                        <div class="healing-gates__card-content">
+                            <div class="healing-gates__card-badge">
+                                <img src="images/badge-blank.png" alt="card badge">
+                            </div>
+                            <h3 class="healing-gates__card-title">Gate I</h3>
+                            <p class="healing-gates__card-description">Know Your Roots</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="healing-gates__card healing-gates__card__2">
+                        <div class="healing-gates__card-content">
+                            <div class="healing-gates__card-badge">
+                                <img src="images/badge2.png" alt="card badge">
+                            </div>
+                            <h3 class="healing-gates__card-title">Gate II</h3>
+                            <p class="healing-gates__card-description">Clear the Channels</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="healing-gates__card healing-gates__card__3">
+
+                        <div class="healing-gates__card-content">
+                            <div class="healing-gates__card-badge">
+                                <img src="images/badge3.png" alt="card badge">
+                            </div>
+                            <h3 class="healing-gates__card-title">Gate III</h3>
+                            <p class="healing-gates__card-description">Reset the Rhythm</p>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="healing-gates__card healing-gates__card__4">
+                        <div class="healing-gates__card-content">
+                            <div class="healing-gates__card-badge">
+                                <img src="images/badge4.png" alt="card badge">
+
+                            </div>
+                            <h3 class="healing-gates__card-title">Gate IV</h3>
+                            <p class="healing-gates__card-description">Nourish the Core</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="healing-gates__card healing-gates__card__5">
+                        <div class="healing-gates__card-content">
+                            <div class="healing-gates__card-badge">
+                                <img src="images/badge5.png" alt="card badge">
+                            </div>
+                            <h3 class="healing-gates__card-title">Gate V</h3>
+                            <p class="healing-gates__card-description">Rewrite the Signals</p>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="healing-gates__card healing-gates__card__6">
+                        <div class="healing-gates__card-content">
+                            <div class="healing-gates__card-badge">
+                                <img src="images/badge6.png" alt="card badge">
+                            </div>
+                            <h3 class="healing-gates__card-title">Gate VI</h3>
+                            <p class="healing-gates__card-description">Breathe into Bliss</p>
+                        </div>
+                    </div>
+                    <!-- Card 7 -->
+                    <div class="healing-gates__card healing-gates__card__7">
+                        <div class="healing-gates__card-content">
+                            <div class="healing-gates__card-badge">
+                                <img src="images/badge7.png" alt="card badge">
+                            </div>
+                            <h3 class="healing-gates__card-title">Gate VII</h3>
+                            <p class="healing-gates__card-description">Become your own Healer</p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Tree -->
+        <section class="tree stepped" id="tree">
+            <div class="tree__container container">
+                <div class="tree__content">
+                    <h2 class="tree__title">
+                        Tree of <span>BioIntelligence</span>
+                    </h2>
+                    <p class="tree__description">
+                        A 3-Phase Framework for Deep Healing
+                    </p>
+                </div>
+                <div class="tree__image-container">
+                    <div class="canopy">
+                        <div class="canopy__content">
+                            <h2 class="canopy__content-title">Canopy</h2>
+                            <p class='canopy__content-description'>Return to Rhythm and Vitality</p>
+                        </div>
+                        <div class="canopy__line">
+                            <svg width="230" height="97" viewBox="0 0 230 97" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0.5 0.5H121.5L229 96.5" stroke="black" stroke-dasharray="2 2" />
+                            </svg>
+                        </div>
+                    </div>
+                    <img src="images/tree.png" alt="BioIntelligence Tree" class="tree__image">
+                    <div class="trunk">
+                        <div class="trunk__content">
+                            <h2 class="trunk__content-title">Trunk</h2>
+                            <p class='trunk__content-description'>Change Your <br>
+                                Internal Language</p>
+                        </div>
+                        <svg width="391" height="113" viewBox="0 0 391 113" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M390.5 1L266 112H1" stroke="black" stroke-linecap="round" stroke-dasharray="2 2" />
+                        </svg>
+
+
+                        <div class="roots">
+                            <div class="roots__content">
+                                <h2 class="root__content-title">Roots</h2>
+                                <p class='root__content-description'>Know Your Story</p>
+                            </div>
+                            <div class="roots__line">
+                                <svg width="203" height="66" viewBox="0 0 203 66" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0.5 65H123.5L202 1" stroke="black" stroke-linecap="round"
+                                        stroke-dasharray="2 2" />
+                                </svg>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="tree__button">
+                    <a href="#" class="btn tree__btn">learn how it works</a>
+                </div>
+        </section>
+
+        <section class="shop" id="shop">
+            <div class="shop__container container">
+                <!-- <div class="shop__bg-image">
+                <img src="images/cta-bg.jpg" alt="">
+            </div> -->
+                <div class="shop__content">
+                    <h2 class="shop__title">
+                        Shop <span>Healing Products</span>
+                    </h2>
+                    <div class="shop__description">Custom formulated products used in The 7 Healing Gates</div>
+                </div>
+                <div class="shop__cards">
+
+                    <!-- Card 1 -->
+                    <div class="shop__card">
+                        <div class="shop__card-image">
+                            <img src="images/product1.png" alt="Product 1">
+                        </div>
+                        <div class="shop__card-content">
+                            <h3 class="shop__card-title">Gut Code</h3>
+                            <p class="shop__card-description">$50</p>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="shop__card">
+                        <div class="shop__card-image">
+                            <img src="images/product2.png" alt="Product 2">
+                        </div>
+                        <div class="shop__card-content">
+                            <h3 class="shop__card-title">Gl Barrier Code</h3>
+                            <p class="shop__card-description">$50</p>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="shop__card">
+                        <div class="shop__card-image">
+                            <img src="images/product3.png" alt="Product 3">
+                        </div>
+                        <div class="shop__card-content">
+                            <h3 class="shop__card-title">Bio Balance</h3>
+                            <p class="shop__card-description">$50</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shop__button">
+                    <a class="shop__btn btn" href="#">shop all products</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about__container container">
+                <div class="about__bg-image">
+                    <img src="images/about-bg.jpg" alt="">
+                </div>
+                <div class="about__content">
+                    <h2 class="about__title">About <span>Dr. Eniko</span></h2>
+                    <p class="designation">Founder</p>
+                    <p class="about__description">
+                        Dr. Eniko’s path to natural healthcare began in a small European village, where life was lived
+                        in
+                        rhythm with nature and healing was intuitive. Inspired by her mother, a veterinarian, she
+                        pursued a
+                        rich academic journey through nursing, medical, and dental school, eventually immigrating to the
+                        U.S. where the fast-paced lifestyle challenged her health and perspective.
+                    </p>
+                    <p class="about__description-block">
+                        This awakening led her back to her roots and into the transformative world of functional
+                        medicine
+                        and Ayurveda. Today, she integrates modern science with ancient wisdom through her Whole Health
+                        Dental model—a holistic approach that treats the whole person, not just symptoms—helping others
+                        reconnect with their vitality and inner bio intelligence.
+                    </p>
+                    <div class="about__button">
+                        <a href="#" class="about__btn btn about__btn--primary">LEARN MORE ABOUT DR. ENIKO</a>
+                        <a href="#" class="about__btn btn about__btn--secondary">LEARN MORE</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__image-wrapper">
+                <img src="images/logo.png" alt="Dr.Eniko Logo" class="footer__logo-image">
+                <img src="images/logo-text.png" alt="Dr.Eniko" class="footer__logo-text">
+            </div>
+            <div class="footer__about">
+                <h4 class="footer__title">About</h4>
+                <a href="#about" class="footer__links-link">About Dr.Eniko</a>
+            </div>
+            <div class="healing-gates__links">
+                <h4 class="footer__title">The 7 Healing Gates</h4>
+                <ul class="footer__links-list">
+                    <li class="footer__links-item">
+                        <a href="#healing-gates" class="footer__links-link">Gate I - Know your Roots</a>
+                    </li>
+                    <li class="footer__links-item">
+                        <a href="#healing-gates" class="footer__links-link">Gate II - Clear the Channels</a>
+                    </li>
+                    <li class="footer__links-item">
+                        <a href="#healing-gates" class="footer__links-link">Gate III - Reset the Rhythm</a>
+                    </li>
+                    <li class="footer__links-item">
+                        <a href="#healing-gates" class="footer__links-link">Gate IV - Nourish the Core</a>
+                    </li>
+                    <li class="footer__links-item">
+                        <a href="#healing-gates" class="footer__links-link">Gate V - Rewrite the Signals</a>
+                    </li>
+                    <li class="footer__links-item">
+                        <a href="#healing-gates" class="footer__links-link">Gate VI - Breathe into Bliss</a>
+                    </li>
+                    <li class="footer__links-item">
+                        <a href="#healing-gates" class="footer__links-link">Gate VII - Become your own Healer</a>
+                    </li>
+
+                </ul>
+            </div>
+            <div class="products__links">
+                <h4 class="footer__title">Products</h4>
+                <ul class="products__links-list">
+                    <li class="products__links-item">
+                        <a href="#shop" class="footer__links-link">Supplements</a>
+                    </li>
+                    <li class="products__links-item">
+                        <a href="#shop" class="footer__links-link">Favorite Things</a>
+                    </li>
+                    <li class="products__links-item">
+                        <a href="#shop" class="footer__links-link">Product Category</a>
+                    </li>
+
+                </ul>
+            </div>
+            <div class="resources__links">
+                <h4 class="footer__title">Resources</h4>
+                <ul class="resources__links-list">
+                    <li class="resources__links-item">
+                        <a href="#" class="footer__links-link">Health Blog</a>
+                    </li>
+                    <li class="products__links-item">
+                        <a href="#" class="footer__links-link">Resource 1</a>
+                    </li>
+                    <li class="products__links-item">
+                        <a href="#" class="footer__links-link">Resource 2</a>
+                    </li>
+                    <li class="products__links-item">
+                        <a href="#" class="footer__links-link">Resource 3</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Slick JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
