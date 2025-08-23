@@ -72,6 +72,14 @@ img {
 }
 
 
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details summary {
+    list-style: none;
+}
+
 
 /* Navbar */
 
@@ -668,7 +676,7 @@ img {
 .canopy__content-description,
 .trunk__content-description,
 .root__content-description {
-    font-family: var(--body-font-family) ;
+    font-family: var(--body-font-family);
     font-weight: 400;
     font-size: 22px;
 }
@@ -1110,10 +1118,25 @@ img {
     margin-bottom: 1rem;
 }
 
-.week__content-title svg {
-    flex-shrink: 0;
+
+.plusminus {
+    stroke: #3C2F2A;
+    stroke-width: 1.875;
+    stroke-linecap: round;
+    stroke-linejoin: round;
     cursor: pointer;
 }
+
+.plusminus .v {
+    transition: transform 200ms ease, opacity 200ms ease;
+    transform-origin: 50% 50%;
+}
+
+details[open] .plusminus .v {
+    transform: scaleY(0);
+    opacity: 0;
+}
+
 
 .week__content-list {
     list-style: none;
